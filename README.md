@@ -74,3 +74,9 @@ Use accurate terms such as **Sass boilerplate, SCSS starter, Sass architecture, 
 flowchart LR
     CHANGE["Style-system change"] --> OWNER["Choose responsible partial"] --> BUILD["Compile"] --> VISUAL["Visual / responsive review"] --> CLEAN["Check duplication / output"] --> PR["Pull request"]
 ```
+
+## Setup and review notes
+
+No root `package.json` was found during the documentation review. Do not assume an npm installation or script is available at the repository root. Inspect the checked-in Sass entry and compiler configuration before selecting a build command. If adding tooling, document the compiler version, source entry and generated CSS destination together, and verify the output before recommending it to users.
+
+Review shared token changes for unintended effects on existing partials and responsive rules. Keep generated CSS and source changes distinguishable.
